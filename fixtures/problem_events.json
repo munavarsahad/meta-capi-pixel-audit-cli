@@ -1,0 +1,89 @@
+{
+  "pixel": [
+    {
+      "event_name": "Purchase",
+      "event_id": "px-order-2001",
+      "event_time": 1798301100,
+      "custom_data": {
+        "currency": "AED",
+        "value": 450,
+        "content_ids": [
+          "SKU-A"
+        ],
+        "order_id": "2001"
+      }
+    },
+    {
+      "event_name": "purchase",
+      "event_time": 1798301200,
+      "custom_data": {
+        "currency": "aed",
+        "value": "0",
+        "order_id": "2002"
+      }
+    },
+    {
+      "event_name": "AddToCart",
+      "event_id": "atc-55aa11",
+      "event_time": 1798300900
+    }
+  ],
+  "capi": [
+    {
+      "event_name": "Purchase",
+      "event_id": "srv-order-2001",
+      "event_time": 1798301102000,
+      "action_source": "website",
+      "event_source_url": "http://shop.example.ae/thank-you?UTM_Source=Facebook&utm_source=facebook&utm_campaign=Winter%20Sale",
+      "user_data": {
+        "em": [
+          "Customer@Example.ae"
+        ],
+        "client_user_agent": "Mozilla/5.0"
+      },
+      "custom_data": {
+        "currency": "USD",
+        "value": 430,
+        "content_ids": [
+          "SKU-B"
+        ],
+        "order_id": "2001"
+      }
+    },
+    {
+      "event_name": "Purchase",
+      "event_id": "srv-order-2001-retry",
+      "event_time": 1798301103,
+      "user_data": {
+        "ph": [
+          "+971501234567"
+        ]
+      },
+      "custom_data": {
+        "value": 430,
+        "order_id": "2001"
+      }
+    },
+    {
+      "event_name": "AddToCart",
+      "event_id": "undefined",
+      "event_time": 1798300901,
+      "action_source": "website",
+      "event_source_url": "https://shop.example.ae/cart"
+    },
+    {
+      "event_name": "Purchase",
+      "event_id": "srv-order-2001-retry",
+      "event_time": 1798301103,
+      "user_data": {
+        "ph": [
+          "+971501234567"
+        ]
+      },
+      "custom_data": {
+        "value": 430,
+        "order_id": "2001"
+      }
+    }
+  ]
+}
